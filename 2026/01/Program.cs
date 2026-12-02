@@ -1,7 +1,7 @@
 ﻿main();
 static void main()
 {
-    int part = 2;
+    int part = 0;
     if (part != 2)
     {
         part1();
