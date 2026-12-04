@@ -62,15 +62,19 @@ static void part2()
             {
                 for (int c2 = 1; c2 < size - c; c2++)
                 {
-                    if (
-                        map[r + r2, c + c2] == '#'
-                        && map[r + c2, c + r2] == '#'
-                        && map[r + r2 + c2, c + r2 + c2] == '#'
-                    )
+                    try
                     {
-                        total++;
-                        // Console.WriteLine($"r {r}, c {c}, i {i}");
+                        if (
+                            map[r + r2, c + c2] == '#'
+                            && map[r - c2, c + r2] == '#'
+                            && map[r + r2 - c2, c + r2 + c2] == '#'
+                        )
+                        {
+                            total++;
+                            // Console.WriteLine($"r {r}, c {c}, i {i}");
+                        }
                     }
+                    catch{}
                 }
             }
         }
